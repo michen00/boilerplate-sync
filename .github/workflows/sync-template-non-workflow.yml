@@ -58,6 +58,7 @@ jobs:
                 - .gitlint
                 - .markdownlint.yml
                 - .prettierrc
+                - scripts/concat-gitignores.sh
                 - tombi.toml
           github-token: ${{ secrets.GITHUB_TOKEN }}
           fail-on-error: 'true'
