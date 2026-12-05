@@ -1,0 +1,29 @@
+# Repository-specific patterns, appended to the generated .gitignore by
+# scripts/concat-gitignores.sh.
+
+# Cursor rules
+.cursor/rules/
+
+# OpenSpec scaffolding
+.claude/commands/opsx/*.md
+.claude/skills/openspec-*/SKILL.md
+.codex/skills/openspec-*/SKILL.md
+.cursor/commands/opsx-*.md
+.cursor/skills/openspec-*/SKILL.md
+.github/prompts/opsx-*.prompt.md
+.github/skills/openspec-*/SKILL.md
+
+# spec-kit scaffolding
+.agents/skills/speckit-*/SKILL.md
+.claude/commands/speckit.*.md
+.cursor/commands/speckit.*.md
+.github/agents/speckit.*.agent.md
+.github/prompts/speckit.*.prompt.md
+.specify/init-options.json
+.specify/scripts/bash/*.sh
+.specify/templates/*.md
+
+# Track dist/ for GitHub Actions (ncc bundle; committed in this repo). Templates may
+# include dist rules above; these negations win when listed after those blocks.
+!dist/
+!dist/**
