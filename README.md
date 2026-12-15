@@ -374,7 +374,7 @@ jobs:
 
 This repository's two template-sync workflows reuse `vars.APP_CLIENT_ID` and `secrets.APP_PRIVATE_KEY`, the same credentials referenced by the release workflow. The App must be installed on the destination repository with **Contents: write** and **Pull requests: write**. The workflow-file stream also requests **Workflows: write**; approve that permission on the installation if needed. Token creation fails if the App lacks the requested permissions.
 
-Both workflows run only from the default branch. Non-workflow files sync weekly or on manual dispatch; workflow files sync on manual dispatch. Changes become signed App-authored pull requests, which can trigger normal PR checks. Runs with no changes skip PR creation. The public template is read using `GITHUB_TOKEN`, so the App token only needs access to this destination repository.
+Both workflows run only from the default branch. They sync weekly on Tuesdays, non-workflow files at 13:17 UTC and workflow files at 13:47 UTC, and on manual dispatch. Changes become signed App-authored pull requests, which can trigger normal PR checks. Runs with no changes skip PR creation. The public template is read using `GITHUB_TOKEN`, so the App token only needs access to this destination repository.
 
 The selection was compared against template commit [`4184670`](https://github.com/michen00/template/commit/418467037184ad493d396ee6ed80de32183ef1d0) on 2026-11-03, and `.github/release.yml` against [`6bf81ce`](https://github.com/michen00/template/commit/6bf81ce56433dd2ae6d9d4c1b71de961f40304ea) on 2026-11-19. These 12 files have equivalent configuration and behavior here:
 
