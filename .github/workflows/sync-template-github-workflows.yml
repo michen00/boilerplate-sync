@@ -3,6 +3,8 @@
 name: Sync boilerplate files (GitHub workflows)
 
 on:
+  schedule:
+    - cron: '47 13 * * 2' # Tuesdays at 13:47 UTC, 30 minutes after the non-workflow sync
   workflow_dispatch:
 
 concurrency:
