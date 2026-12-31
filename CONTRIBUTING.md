@@ -130,7 +130,7 @@ make rebuild  # Clean and build from scratch
 
 Commit the changes using the [conventional commits](https://www.conventionalcommits.org) message style.
 
-- Every non-merge, non-bot commit subject is checked automatically: it must match `type(scope): subject` (scope optional), stay at or under 50 characters, and not end with a period. Run `python3 -m checks.check_commit_messages` to check locally before pushing.
+- A commit subject must match `type(scope): subject` (scope optional), stay at or under 50 characters, and not end with a period. The gitlint hook checks it as you commit.
 
 Continue with pushing the local commits to GitHub:
 

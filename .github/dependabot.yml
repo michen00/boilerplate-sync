@@ -22,7 +22,7 @@ updates:
         update-types: ['version-update:semver-major']
     cooldown:
       default-days: 7
-  # requirements-dev.txt, and requirements-hooks.txt with its uv pip compile source.
+  # requirements-hooks.txt, with its uv pip compile source.
   - package-ecosystem: uv
     directory: /
     patterns: ['*']
